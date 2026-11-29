@@ -175,3 +175,6 @@ img, svg { max-width: 100%; }
 .page-hero { padding: clamp(56px, 8vw, 96px) 0 clamp(40px, 6vw, 72px); }
 .page-hero p { max-width: 56ch; color: #cbd5e1; font-size: 1.12rem; }
 .note { font-size: .85rem; color: var(--aco); border-left: 3px solid var(--ambar); padding-left: 12px; margin-top: 28px; }
+
+/* Botão "Testar a demonstração" nos cards de cases */
+.case-link { margin-top: 18px; padding: 11px 20px; font-size: .92rem; }

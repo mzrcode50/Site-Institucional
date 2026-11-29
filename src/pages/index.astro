@@ -82,7 +82,7 @@ const homeCases = casesData.items.slice(0, 2);
       <div class="section-head">
         <span class="eyebrow">Projetos</span>
         <h2>O que estamos construindo</h2>
-        <p class="muted">Estamos começando, e já temos projetos em andamento para negócios reais.</p>
+        <p class="muted">Estamos começando: teste uma demonstração de sistema e conheça os projetos que já estão em andamento.</p>
       </div>
       <div class="cards">
         <article class="case">
@@ -93,6 +93,9 @@ const homeCases = casesData.items.slice(0, 2);
             <span class="badge">{homeCases[0].status}</span>
             <h3>{homeCases[0].title}</h3>
             <p>{homeCases[0].text}</p>
+            {homeCases[0].link && (
+              <a class="btn btn-primary case-link" href={homeCases[0].link} target="_blank" rel="noopener">{homeCases[0].linkLabel || 'Ver projeto'} ↗</a>
+            )}
           </div>
         </article>
         <article class="case">
@@ -103,6 +106,9 @@ const homeCases = casesData.items.slice(0, 2);
             <span class="badge t">{homeCases[1].status}</span>
             <h3>{homeCases[1].title}</h3>
             <p>{homeCases[1].text}</p>
+            {homeCases[1].link && (
+              <a class="btn btn-primary case-link" href={homeCases[1].link} target="_blank" rel="noopener">{homeCases[1].linkLabel || 'Ver projeto'} ↗</a>
+            )}
           </div>
         </article>
       </div>

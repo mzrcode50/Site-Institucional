@@ -94,6 +94,8 @@ collections:
               - { name: text, label: Resumo curto, widget: text }
               - { name: challenge, label: O desafio (opcional), widget: text, required: false }
               - { name: solution, label: A solução (opcional), widget: text, required: false }
+              - { name: link, label: "Link do projeto ou demonstração (opcional)", widget: string, required: false }
+              - { name: linkLabel, label: "Texto do botão (ex.: Testar a demonstração)", widget: string, required: false }
 
   - name: etapas
     label: Como trabalhamos
