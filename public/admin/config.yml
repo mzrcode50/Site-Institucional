@@ -26,6 +26,7 @@ collections:
           - { name: taglineLong, label: Slogan longo, widget: string }
           - { name: region, label: Região de atendimento, widget: string }
           - { name: email, label: E-mail de contato, widget: string, required: false }
+          - { name: instagram, label: "Instagram (só o @, sem o símbolo; ex.: mzrcode.oficial)", widget: string, required: false }
           - name: phones
             label: Telefones (WhatsApp)
             widget: list

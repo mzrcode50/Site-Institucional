@@ -10,6 +10,7 @@ export const site = {
   taglineLong: settings.taglineLong,
   region: settings.region,
   email: settings.email,
+  instagram: settings.instagram ?? '', // só o @, sem o símbolo
   phones: settings.phones.map((p) => ({ label: p.label, display: p.number, wa: toWa(p.number) })),
 };
 
