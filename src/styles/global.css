@@ -164,7 +164,7 @@ img, svg { max-width: 100%; }
 @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; } }
 
 /* Botão flutuante WhatsApp */
-.wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 60; display: inline-flex; align-items: center; gap: 10px; background: var(--ambar); color: var(--grafite); font: 700 .95rem var(--font-title); text-decoration: none; padding: 14px 20px; border-radius: 99px; box-shadow: 0 12px 30px -8px rgba(0,0,0,.5); transition: transform .15s; }
+.wa-float { position: fixed; right: 18px; bottom: 70px; z-index: 60; display: inline-flex; align-items: center; gap: 10px; background: var(--ambar); color: var(--grafite); font: 700 .95rem var(--font-title); text-decoration: none; padding: 14px 20px; border-radius: 99px; box-shadow: 0 12px 30px -8px rgba(0,0,0,.5); transition: transform .15s; }
 .wa-float:hover { transform: translateY(-3px) scale(1.03); }
 .wa-float svg { width: 22px; height: 22px; fill: var(--grafite); }
 .wa-float::after { content: ''; position: absolute; inset: 0; border-radius: 99px; border: 2px solid var(--ambar); animation: pulse 2.4s infinite; }
@@ -178,3 +178,6 @@ img, svg { max-width: 100%; }
 
 /* Botão "Testar a demonstração" nos cards de cases */
 .case-link { margin-top: 18px; padding: 11px 20px; font-size: .92rem; }
+
+/* Selo "Powered by Netlify" (plano gratuito): não aparece na impressão */
+@media print { #nl-badge-frame { display: none !important; } }
