@@ -88,7 +88,7 @@ const homeCases = casesData.items.slice(0, 3);
       <div class="cards">
         {homeCases.map((c, i) => (
           <article class="case">
-            <CaseVisual tipo={c.visual} />
+            <CaseVisual tipo={c.visual} imagem={c.imagem} alt={`Tela de ${c.title}`} />
             <div class="case-body">
               <span class={`badge ${i % 2 === 1 ? 't' : ''}`}>{c.status}</span>
               <h3>{c.title}</h3>

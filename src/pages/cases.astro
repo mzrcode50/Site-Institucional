@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import { waLink } from '../data/site';
 import data from '../content/cases.json';
+import CaseVisual from '../components/CaseVisual.astro';
 // Os cases ficam em src/content/cases.json (editável pelo CMS em /admin).
 // TODO: quando os clientes fecharem e autorizarem, trocar por cases reais (nome, problema, solução, resultado, depoimento).
 ---
@@ -21,6 +22,7 @@ import data from '../content/cases.json';
     <div class="container cards">
       {data.items.map((c, i) => (
         <article class="case">
+          <CaseVisual tipo={c.visual} imagem={c.imagem} alt={`Tela de ${c.title}`} />
           <div class="case-body">
             <span class={`badge ${i % 2 === 1 ? 't' : ''}`}>{c.status}</span>
             <h3>{c.title}</h3>

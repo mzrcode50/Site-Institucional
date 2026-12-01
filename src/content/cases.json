@@ -8,7 +8,8 @@
       "text": "Sistema de gestão financeira completo, com fluxo de caixa projetado, contas a pagar e a receber e relatórios. Teste agora, com dados fictícios.",
       "link": "https://mzrcode-financeiro.netlify.app",
       "linkLabel": "Testar a demonstração",
-      "visual": "grafico"
+      "visual": "grafico",
+      "imagem": "/cases/financeiro.jpg"
     },
     {
       "status": "Demonstração",
@@ -18,7 +19,8 @@
       "text": "O cliente escolhe o serviço, o barbeiro e o horário livre. O dono acompanha tudo num painel completo. Teste agora, com dados fictícios.",
       "link": "https://mzrcode-agendamento.netlify.app",
       "linkLabel": "Testar a demonstração",
-      "visual": "agenda"
+      "visual": "agenda",
+      "imagem": "/cases/agendamento.jpg"
     },
     {
       "status": "Em andamento",
@@ -28,7 +30,8 @@
       "text": "Presença digital profissional para pequenos negócios, com foco em ser encontrado e em gerar contatos.",
       "link": "",
       "linkLabel": "",
-      "visual": "site"
+      "visual": "site",
+      "imagem": ""
     },
     {
       "status": "Em andamento",
@@ -38,7 +41,8 @@
       "text": "Controle econômico completo para uma empresa: entradas, saídas e visão clara do caixa.",
       "link": "",
       "linkLabel": "",
-      "visual": "grafico"
+      "visual": "grafico",
+      "imagem": ""
     },
     {
       "status": "Em breve",
@@ -48,7 +52,8 @@
       "text": "Estamos abertos a novos desafios e a construir junto com você.",
       "link": "",
       "linkLabel": "",
-      "visual": "site"
+      "visual": "site",
+      "imagem": ""
     }
   ]
 }

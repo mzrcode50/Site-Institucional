@@ -98,6 +98,7 @@ collections:
               - { name: link, label: "Link do projeto ou demonstração (opcional)", widget: string, required: false }
               - { name: linkLabel, label: "Texto do botão (ex.: Testar a demonstração)", widget: string, required: false }
               - { name: visual, label: "Desenho do card", widget: select, required: false, options: [{ label: Gráfico, value: grafico }, { label: Agenda, value: agenda }, { label: Site, value: site }] }
+              - { name: imagem, label: "Foto do site ou sistema (opcional, horizontal)", widget: image, required: false }
 
   - name: etapas
     label: Como trabalhamos
