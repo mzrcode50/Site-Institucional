@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Icons from '../components/Icons.astro';
+import CaseVisual from '../components/CaseVisual.astro';
 import { site, waLink } from '../data/site';
 
 import servicesData from '../content/services.json';
@@ -8,7 +9,7 @@ import stepsData from '../content/steps.json';
 import casesData from '../content/cases.json';
 const services = servicesData.items.slice(0, 3).map((s) => ({ icon: s.icon, t: s.title, d: s.description }));
 const steps = stepsData.items.map((s) => [s.title, s.short]);
-const homeCases = casesData.items.slice(0, 2);
+const homeCases = casesData.items.slice(0, 3);
 ---
 <Layout
   title="Desenvolvimento de sites e sistemas em São Paulo e Mauá | MzRCode"
@@ -82,35 +83,22 @@ const homeCases = casesData.items.slice(0, 2);
       <div class="section-head">
         <span class="eyebrow">Projetos</span>
         <h2>O que estamos construindo</h2>
-        <p class="muted">Estamos começando: teste uma demonstração de sistema e conheça os projetos que já estão em andamento.</p>
+        <p class="muted">Estamos começando: teste nossas demonstrações de sistema e conheça os projetos que já estão em andamento.</p>
       </div>
       <div class="cards">
-        <article class="case">
-          <div class="case-visual">
-            <svg viewBox="0 0 200 110" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 100h180" stroke="#334155" stroke-width="2"/><path d="M20 80 L60 55 L95 68 L140 30 L185 15" stroke="#2DD4BF" stroke-width="4"/><rect x="25" y="85" width="14" height="15" fill="#FBBF24" stroke="none"/><rect x="75" y="75" width="14" height="25" fill="#FBBF24" stroke="none"/><rect x="125" y="60" width="14" height="40" fill="#FBBF24" stroke="none"/></g></svg>
-          </div>
-          <div class="case-body">
-            <span class="badge">{homeCases[0].status}</span>
-            <h3>{homeCases[0].title}</h3>
-            <p>{homeCases[0].text}</p>
-            {homeCases[0].link && (
-              <a class="btn btn-primary case-link" href={homeCases[0].link} target="_blank" rel="noopener">{homeCases[0].linkLabel || 'Ver projeto'} ↗</a>
-            )}
-          </div>
-        </article>
-        <article class="case">
-          <div class="case-visual">
-            <svg viewBox="0 0 200 110" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="12" width="160" height="86" rx="8" stroke="#2DD4BF" stroke-width="3"/><path d="M20 32h160" stroke="#2DD4BF" stroke-width="3"/><rect x="36" y="46" width="60" height="10" rx="3" fill="#FBBF24" stroke="none"/><rect x="36" y="64" width="100" height="8" rx="3" fill="#334155" stroke="none"/><rect x="36" y="78" width="80" height="8" rx="3" fill="#334155" stroke="none"/></g></svg>
-          </div>
-          <div class="case-body">
-            <span class="badge t">{homeCases[1].status}</span>
-            <h3>{homeCases[1].title}</h3>
-            <p>{homeCases[1].text}</p>
-            {homeCases[1].link && (
-              <a class="btn btn-primary case-link" href={homeCases[1].link} target="_blank" rel="noopener">{homeCases[1].linkLabel || 'Ver projeto'} ↗</a>
-            )}
-          </div>
-        </article>
+        {homeCases.map((c, i) => (
+          <article class="case">
+            <CaseVisual tipo={c.visual} />
+            <div class="case-body">
+              <span class={`badge ${i % 2 === 1 ? 't' : ''}`}>{c.status}</span>
+              <h3>{c.title}</h3>
+              <p>{c.text}</p>
+              {c.link && (
+                <a class="btn btn-primary case-link" href={c.link} target="_blank" rel="noopener">{c.linkLabel || 'Ver projeto'} ↗</a>
+              )}
+            </div>
+          </article>
+        ))}
       </div>
       <p style="margin-top:32px"><a href="/cases/" style="font-weight:600;color:var(--turquesa)">Ver projetos →</a></p>
     </div>

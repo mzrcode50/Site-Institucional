@@ -1,8 +1,54 @@
 {
   "items": [
-    { "status": "Demonstração", "title": "Painel financeiro para barbearia", "challenge": "um pequeno negócio precisa saber quanto entra, quanto sai e quanto vai sobrar no fim do mês.", "solution": "um painel com alertas de contas, gráficos, previsão de caixa para até 90 dias e relatório mensal, que funciona no computador e no celular.", "text": "Sistema de gestão financeira completo, com fluxo de caixa projetado, contas a pagar e a receber e relatórios. Teste agora, com dados fictícios.", "link": "https://mzrcode-financeiro.netlify.app", "linkLabel": "Testar a demonstração" },
-    { "status": "Em andamento", "title": "Site institucional", "challenge": "um negócio local precisa ser encontrado e passar confiança online.", "solution": "um site rápido, otimizado para o Google, com contato direto pelo WhatsApp.", "text": "Presença digital profissional para pequenos negócios, com foco em ser encontrado e em gerar contatos.", "link": "", "linkLabel": "" },
-    { "status": "Em andamento", "title": "Sistema de fluxo de caixa", "challenge": "uma empresa precisa controlar entradas e saídas com clareza.", "solution": "um sistema sob medida com visão do caixa, categorias e relatórios.", "text": "Controle econômico completo para uma empresa: entradas, saídas e visão clara do caixa.", "link": "", "linkLabel": "" },
-    { "status": "Em breve", "title": "O seu projeto pode ser o próximo", "challenge": "", "solution": "", "text": "Estamos abertos a novos desafios e a construir junto com você.", "link": "", "linkLabel": "" }
+    {
+      "status": "Demonstração",
+      "title": "Painel financeiro para barbearia",
+      "challenge": "um pequeno negócio precisa saber quanto entra, quanto sai e quanto vai sobrar no fim do mês.",
+      "solution": "um painel com alertas de contas, gráficos, previsão de caixa para até 90 dias e relatório mensal, que funciona no computador e no celular.",
+      "text": "Sistema de gestão financeira completo, com fluxo de caixa projetado, contas a pagar e a receber e relatórios. Teste agora, com dados fictícios.",
+      "link": "https://mzrcode-financeiro.netlify.app",
+      "linkLabel": "Testar a demonstração",
+      "visual": "grafico"
+    },
+    {
+      "status": "Demonstração",
+      "title": "Agendamento online para barbearia",
+      "challenge": "uma barbearia com 3 cadeiras perde tempo marcando horário pelo WhatsApp e não sabe quais dias e clientes dão mais movimento.",
+      "solution": "o cliente marca sozinho em 4 passos e o barbeiro tem um painel com agenda, encaixes, relatórios, lista de clientes, serviços, produtos e horários de cada um.",
+      "text": "O cliente escolhe o serviço, o barbeiro e o horário livre. O dono acompanha tudo num painel completo. Teste agora, com dados fictícios.",
+      "link": "https://mzrcode-agendamento.netlify.app",
+      "linkLabel": "Testar a demonstração",
+      "visual": "agenda"
+    },
+    {
+      "status": "Em andamento",
+      "title": "Site institucional",
+      "challenge": "um negócio local precisa ser encontrado e passar confiança online.",
+      "solution": "um site rápido, otimizado para o Google, com contato direto pelo WhatsApp.",
+      "text": "Presença digital profissional para pequenos negócios, com foco em ser encontrado e em gerar contatos.",
+      "link": "",
+      "linkLabel": "",
+      "visual": "site"
+    },
+    {
+      "status": "Em andamento",
+      "title": "Sistema de fluxo de caixa",
+      "challenge": "uma empresa precisa controlar entradas e saídas com clareza.",
+      "solution": "um sistema sob medida com visão do caixa, categorias e relatórios.",
+      "text": "Controle econômico completo para uma empresa: entradas, saídas e visão clara do caixa.",
+      "link": "",
+      "linkLabel": "",
+      "visual": "grafico"
+    },
+    {
+      "status": "Em breve",
+      "title": "O seu projeto pode ser o próximo",
+      "challenge": "",
+      "solution": "",
+      "text": "Estamos abertos a novos desafios e a construir junto com você.",
+      "link": "",
+      "linkLabel": "",
+      "visual": "site"
+    }
   ]
 }

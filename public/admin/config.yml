@@ -97,6 +97,7 @@ collections:
               - { name: solution, label: A solução (opcional), widget: text, required: false }
               - { name: link, label: "Link do projeto ou demonstração (opcional)", widget: string, required: false }
               - { name: linkLabel, label: "Texto do botão (ex.: Testar a demonstração)", widget: string, required: false }
+              - { name: visual, label: "Desenho do card", widget: select, required: false, options: [{ label: Gráfico, value: grafico }, { label: Agenda, value: agenda }, { label: Site, value: site }] }
 
   - name: etapas
     label: Como trabalhamos
